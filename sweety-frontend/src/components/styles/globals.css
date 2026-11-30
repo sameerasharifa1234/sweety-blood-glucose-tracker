@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{
+    color-scheme:light
+}
+*{
+    box-sizing:border-box
+}
+body{
+    margin:0;
+    background:#f5f9ff;
+    color:#101b45;
+    font-family:Arial,Helvetica,sans-serif
+}
+.soft-bg{
+    background:radial-gradient(circle at 80% 10%,#dff4ff 0,transparent 28%),
+    linear-gradient(135deg,#f8fbff,#eef7ff)
+}
+.panel{
+    background:rgba(255,255,255,.94);
+    border:1px solid #e1ebff;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(38,95,180,.08)
+}
+.btn-primary{
+    background:linear-gradient(100deg,#287cf6,#0759ed);
+    color:#fff;
+    border-radius:12px;
+    padding:12px 18px;
+    font-weight:700;
+    box-shadow:0 7px 16px rgba(23,105,245,.18)
+}
+.btn-primary:hover{
+    filter:brightness(1.04)
+}
+.field{
+    width:100%;
+    border:1px solid #cbd8f3;
+    border-radius:12px;
+    padding:13px 15px;
+    outline:none;
+    background:#fff;
+    color:#101b45
+}
+.field:focus{
+    border-color:#287cf6;
+    box-shadow:0 0 0 3px #287cf61a
+}
+.muted{
+    color:#64748b
+}
+.brand-gradient{
+    background:linear-gradient(135deg,#1769f5,#11c4bd)
+}
+
+/* Print to PDF Styling */
+@media print {
+  aside,
+  header,
+  .no-print,
+  button,
+  input,
+  select {
+    display: none !important;
+  }
+  body, main {
+    background: #fff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    color: #000 !important;
+  }
+  .panel {
+    box-shadow: none !important;
+    border: 1px solid #e2e8f0 !important;
+    background: #fff !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
+
+.print-only {
+  display: none;
+}
