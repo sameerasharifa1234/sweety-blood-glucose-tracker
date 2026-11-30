@@ -188,6 +188,8 @@ export default function ReadingManager() {
         setItems(updatedMapped);
         saveReadings(updatedMapped);
       }
+      setToast({ show: true, message: 'Reading updated successfully!' });
+      setTimeout(() => setToast({ show: false, message: '' }), 2500);
     } else {
       const res = await readingsApi.create({
         glucose_value: Number(value),
@@ -202,6 +204,8 @@ export default function ReadingManager() {
         setItems(finalItems);
         saveReadings(finalItems);
       }
+      setToast({ show: true, message: 'Reading added successfully!' });
+      setTimeout(() => setToast({ show: false, message: '' }), 2500);
     }
   }
 
